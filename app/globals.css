@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial,
+    sans-serif;
+  background: #faf8f5;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e8e3db;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: 0.5px;
+}
+
+.nav nav a {
+  margin-left: 1.5rem;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.nav nav a:hover {
+  color: #000;
+}
+
+.hero {
+  padding: 5rem 0 4rem;
+  max-width: 640px;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  color: #555;
+  font-size: 1.05rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  padding: 2rem 0 4rem;
+}
+
+.card {
+  aspect-ratio: 1 / 1;
+  background: #efe9df;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  color: #444;
+  transition: background 0.2s;
+}
+
+.card:hover {
+  background: #e6dfd1;
+}
+
+footer {
+  padding-top: 2rem;
+  border-top: 1px solid #e8e3db;
+  color: #888;
+  font-size: 0.9rem;
+}
